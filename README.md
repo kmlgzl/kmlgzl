@@ -13,6 +13,6 @@
 ---
 
 ## About Me
-* Focused on **Crypto & Gaming** — exploring where blockchain, digital ownership, and interactive games meet.
+* Focused on **Crypto & Gaming** exploring where blockchain, digital ownership, and interactive games meet.
 * Passionate about a **decentralized future**, community-driven ecosystems, and next-gen digital experiences.
 * Sharing thoughts, updates, and content across **X** and **YouTube**.
