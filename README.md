@@ -1,8 +1,6 @@
 <div align="center">
 
-[![ReaLisT](https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=42&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&height=70&lines=ReaLisT)](https://github.com/kmlgzl)
-
-**Crypto Gaming**
+![ReaLisT Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0284c7&height=180&section=header&text=ReaLisT&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Crypto%20Gaming&descAlignY=62&descSize=20&animation=fadeIn)
 
 [![X (Twitter)](https://img.shields.io/badge/kml__gzl-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/kml_gzl)
 [![YouTube](https://img.shields.io/badge/kmlgzl-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@kmlgzl)
