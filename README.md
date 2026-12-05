@@ -14,6 +14,6 @@
 ---
 
 ## About Me
-* In **crypto since 2013**, focused on **Crypto & Gaming** — exploring where blockchain, digital ownership, and interactive games meet.
+* In **crypto since 2013**, focused on **Crypto & Gaming** exploring where blockchain, digital ownership, and interactive games meet.
 * Building open-source **privacy & Zano tools** for a **decentralized future** and community-driven ecosystems.
 * Sharing thoughts, updates, and content across **X** and **YouTube**.
