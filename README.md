@@ -5,6 +5,8 @@
 [![X (Twitter)](https://img.shields.io/badge/kml__gzl-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/kml_gzl)
 [![YouTube](https://img.shields.io/badge/kmlgzl-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@kmlgzl)
 
+![Profile Views](https://komarev.com/ghpvc/?username=kmlgzl&label=PROFILE+VIEWS&color=0284c7&style=for-the-badge)
+
 > Building toward a decentralized future.
 
 </div>
